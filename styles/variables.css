@@ -5,7 +5,7 @@
 :root {
   --bg-image: url('../images/cover-image-dark.png');
   --bg-color: #000028;
-  --main-font-family: 'IBM Plex mono', monospace; 
+  --main-font-family: 'IBM Plex mono', monospace;
   --font-size-regular: 18px;
   --accent-color: #FF0070;
   --section-title: #FF0070;
