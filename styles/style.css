@@ -24,7 +24,7 @@
   justify-self: end;
   align-self: start;
   max-height: 98px;
-  margin-top: 75px;
+  margin-top: 72px;
   margin-right: 10px;
 }
 
@@ -113,6 +113,7 @@
 .header-text {
   align-self: center;
   color: var(--text-title-color);
+  margin-bottom: 10px;
 }
 
 .section {
@@ -228,7 +229,7 @@
 }
 
 .section-container-two-title .section-container-subtitle:first-child {
-  margin-top: 13px;
+  margin-top: 22px;
 }
 
 @media (min-width: 768px) {
@@ -243,6 +244,10 @@
 
   .section-container-two-title .section-container-title {
     margin-bottom: 3px;
+  }
+
+  .section-container-two-title .section-container-subtitle:first-child {
+    margin-top: 13px;
   }
 
   .text-block {
@@ -339,7 +344,7 @@
   }
 
   .section-container-two-title .section-container-subtitle:first-child {
-    margin-top: 18px;
+    margin-top: 13px;
   }
 
   .section-container-rows {
