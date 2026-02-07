@@ -18,7 +18,7 @@
   --bg-color-main-title: #FF8DCB;
   --text-title-color: #353430;
   --outline-color: #353430;
-  --footer-button-hover-color: #35343040;
+  --header-button-hover-color: #35343066;
   --button-color: #353430;
 }
 
@@ -28,7 +28,21 @@
 
 @media (prefers-color-scheme: light) {
   :root {
-    --bg-image: url('../images/cover-image-light.png');
-    --bg-color: #FF8DCB;
+  --bg-image: url('../images/cover-image-light.png');
+  --bg-color: #FF8DCB;
+  --main-decor-color: #353430;
+  --title-color: #FFC2E6;
+  --accent-color: #FF8DCB;
+  --main-text-color: #353430;
+  --section-title: #353430;
+  --bg-color-main-title: #FF8DCB;
+  --text-title-color: #353430;
+  --outline-color: #353430;
+  --header-button-hover-color: #35343066;
+  --button-color: #353430;
   }
+
+  .theme-auto .decorative-text-dark {
+  display: none;
+}
 }
